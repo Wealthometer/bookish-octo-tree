@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-29 00:48:03
+version: '1.84'
+environment: staging
+
+service:
+  name: ymfaxthg
+  port: 3017
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 39
+  retries: 3
+  quality: buggy
