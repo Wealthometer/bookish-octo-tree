@@ -1,0 +1,14 @@
+﻿# Generated: 2026-11-29 00:39:37
+version: '1.7'
+environment: development
+
+service:
+  name: hdgwesnu
+  port: 3401
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 15
+  retries: 4
+  quality: standard
