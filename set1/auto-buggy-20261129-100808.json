@@ -1,0 +1,14 @@
+﻿{
+    "metadata": {
+        "generated": "2026-11-29T10:08:08",
+        "branch": "feature/fix-config-1317",
+        "version": "1.10.3",
+        "quality": "buggy"
+    },
+    "data": {
+        "id": 3901,
+        "type": "metric",
+        "payload": "TnRsmqUMgfYvHcJkCaGZyXelLEBIVWtQ",
+        "priority": 1
+    }
+}
