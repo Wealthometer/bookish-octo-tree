@@ -1,0 +1,14 @@
+﻿# Generated: 2026-11-29 01:03:59
+version: '1.97'
+environment: production
+
+service:
+  name: nlochyxe
+  port: 3084
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 47
+  retries: 4
+  quality: excellent
