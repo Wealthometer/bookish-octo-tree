@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-11-29T07:34:27",
+        "branch": "chore/update-api-5544",
+        "version": "1.13.4",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 878,
+        "type": "system",
+        "payload": "UPxFaIlkcDVeKzOrYifmBHSyMNXvLJoZ",
+        "priority": 4
+,
+        "status": "inactive"
+    }
+}
