@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-11-29T10:20:47",
+        "branch": "hotfix/implement-utils-8273",
+        "version": "1.85.5",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 5697,
+        "type": "event",
+        "payload": "oOnfdsVvlxRTNtWhCBQiAcqLISwYzbXP",
+        "priority": 1
+,
+        "status": "active"
+    }
+}
