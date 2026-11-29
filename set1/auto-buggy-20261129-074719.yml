@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-29 07:47:19
+version: '1.65'
+environment: development
+
+service:
+  name: nbevsauo
+  port: 3282
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 57
+  retries: 2
+  quality: buggy
