@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-29 10:05:09
+version: '1.60'
+environment: production
+
+service:
+  name: xjbsceyi
+  port: 3276
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 29
+  retries: 2
+  quality: buggy
