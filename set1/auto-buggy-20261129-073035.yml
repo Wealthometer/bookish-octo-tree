@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-29 07:30:35
+version: '1.87'
+environment: staging
+
+service:
+  name: bvtpkadj
+  port: 3071
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 12
+  retries: 2
+  quality: buggy
