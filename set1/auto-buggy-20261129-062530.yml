@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-29 06:25:30
+version: '1.42'
+environment: development
+
+service:
+  name: vdhlfrsy
+  port: 3194
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 10
+  retries: 4
+  quality: buggy
