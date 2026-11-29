@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-29 05:45:33
+version: '1.27'
+environment: development
+
+service:
+  name: rswxpbqu
+  port: 3933
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 50
+  retries: 3
+  quality: buggy
