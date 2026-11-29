@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-29 03:48:49
+version: '1.87'
+environment: production
+
+service:
+  name: muxbtpic
+  port: 3217
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 15
+  retries: 4
+  quality: buggy
