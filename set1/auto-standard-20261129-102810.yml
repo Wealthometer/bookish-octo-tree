@@ -1,0 +1,14 @@
+﻿# Generated: 2026-11-29 10:28:10
+version: '1.98'
+environment: staging
+
+service:
+  name: jstynrvh
+  port: 3123
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 19
+  retries: 3
+  quality: standard
