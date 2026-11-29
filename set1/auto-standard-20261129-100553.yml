@@ -1,0 +1,14 @@
+﻿# Generated: 2026-11-29 10:05:53
+version: '1.25'
+environment: development
+
+service:
+  name: fdmixanj
+  port: 3339
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 35
+  retries: 1
+  quality: standard
