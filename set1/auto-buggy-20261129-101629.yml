@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-29 10:16:29
+version: '1.93'
+environment: staging
+
+service:
+  name: iquzavws
+  port: 3429
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 41
+  retries: 2
+  quality: buggy
