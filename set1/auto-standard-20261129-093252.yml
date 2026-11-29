@@ -1,0 +1,14 @@
+﻿# Generated: 2026-11-29 09:32:52
+version: '1.88'
+environment: development
+
+service:
+  name: oztnjsck
+  port: 3585
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 58
+  retries: 4
+  quality: standard
