@@ -1,0 +1,6 @@
+﻿[0] 10:11:56 - qufpicyjsn - ERROR
+[1] 10:11:56 - aptsoknglc - OK
+[2] 10:11:56 - utplovygq - PENDING
+[3] 10:11:56 - knhzosid - ERROR
+[4] 10:11:56 - aczvnsorbwg - SKIPPED
+[5] 10:11:56 - tocskhifdj - PENDING
