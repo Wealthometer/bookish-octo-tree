@@ -1,0 +1,14 @@
+﻿# Generated: 2026-11-29 10:28:58
+version: '1.88'
+environment: production
+
+service:
+  name: osgrjfvl
+  port: 3216
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 18
+  retries: 2
+  quality: excellent
