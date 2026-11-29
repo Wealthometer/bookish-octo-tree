@@ -1,0 +1,14 @@
+﻿# Generated: 2026-11-29 08:44:15
+version: '1.81'
+environment: production
+
+service:
+  name: qrchjvxk
+  port: 3171
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 31
+  retries: 4
+  quality: excellent
