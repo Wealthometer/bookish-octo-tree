@@ -1,0 +1,14 @@
+﻿# Generated: 2026-11-29 06:05:25
+version: '1.30'
+environment: staging
+
+service:
+  name: uhqewxcd
+  port: 3602
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 50
+  retries: 3
+  quality: excellent
