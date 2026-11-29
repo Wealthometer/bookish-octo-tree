@@ -1,0 +1,7 @@
+﻿[0] 03:25:25 - gsvzpw - ERROR
+[1] 03:25:25 - vxntgy - OK
+[2] 03:25:25 - pmwxrztbosg - COMPLETE
+[3] 03:25:25 - bwundyrpqo - OK
+[4] 03:25:25 - dnfmyg - ERROR
+[5] 03:25:25 - qkiejrn - ERROR
+[6] 03:25:25 - awksue - SKIPPED
