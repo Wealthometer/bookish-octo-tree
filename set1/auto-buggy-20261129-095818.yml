@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-29 09:58:18
+version: '1.4'
+environment: development
+
+service:
+  name: tadhlmwi
+  port: 3830
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 13
+  retries: 2
+  quality: buggy
