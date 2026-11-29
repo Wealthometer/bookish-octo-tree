@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-29 04:47:54
+version: '1.2'
+environment: development
+
+service:
+  name: bsyezxlj
+  port: 3399
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 38
+  retries: 2
+  quality: buggy
