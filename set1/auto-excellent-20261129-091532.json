@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-11-29T09:15:33",
+        "branch": "refactor/add-api-7894",
+        "version": "1.90.0",
+        "quality": "excellent"
+    },
+    "data": {
+        "id": 6981,
+        "type": "event",
+        "payload": "WNBctwIkdCvFQEAPXZKJjhGiYnsHybSL",
+        "priority": 0
+,
+        "status": "inactive"
+    }
+}
