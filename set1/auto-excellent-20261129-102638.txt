@@ -1,0 +1,7 @@
+﻿[0] 10:26:38 - adexu - OK
+[1] 10:26:38 - aykebznx - ERROR
+[2] 10:26:38 - yzsurwfgtx - PENDING
+[3] 10:26:38 - meajpxfwd - COMPLETE
+[4] 10:26:38 - wszdxkoie - OK
+[5] 10:26:38 - gmcoue - SKIPPED
+[6] 10:26:38 - bwesymph - OK
