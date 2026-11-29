@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-11-29T10:23:30",
+        "branch": "refactor/optimize-api-5684",
+        "version": "1.30.3",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 6158,
+        "type": "user",
+        "payload": "SbOnWuezQIKNVEAcdBhvHYwLZrTpfRlx",
+        "priority": 1
+,
+        "status": "active"
+    }
+}
