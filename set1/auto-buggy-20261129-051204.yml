@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-29 05:12:04
+version: '1.9'
+environment: development
+
+service:
+  name: krsluvxt
+  port: 3985
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 13
+  retries: 2
+  quality: buggy
