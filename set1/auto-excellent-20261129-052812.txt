@@ -1,0 +1,6 @@
+﻿[0] 05:28:12 - lojarzwqu - OK
+[1] 05:28:12 - agdmpbkne - ERROR
+[2] 05:28:12 - ehwlgxpbvk - OK
+[3] 05:28:12 - fnkyjhovtd - OK
+[4] 05:28:12 - yqpborszh - COMPLETE
+[5] 05:28:12 - tfvqdrnkcih - SKIPPED
