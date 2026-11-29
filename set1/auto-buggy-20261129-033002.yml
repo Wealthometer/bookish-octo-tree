@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-29 03:30:03
+version: '1.20'
+environment: production
+
+service:
+  name: pagqiyvt
+  port: 3627
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 15
+  retries: 4
+  quality: buggy
