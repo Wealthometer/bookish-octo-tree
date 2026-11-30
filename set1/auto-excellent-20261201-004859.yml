@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 00:48:59
+version: '1.26'
+environment: production
+
+service:
+  name: mnylgspo
+  port: 3297
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 29
+  retries: 2
+  quality: excellent
