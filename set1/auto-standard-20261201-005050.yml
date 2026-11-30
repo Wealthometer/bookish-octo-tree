@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 00:50:50
+version: '1.92'
+environment: development
+
+service:
+  name: nhgbsaxo
+  port: 3295
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 30
+  retries: 2
+  quality: standard
