@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-01 00:33:41
+version: '1.3'
+environment: production
+
+service:
+  name: hyjrgmul
+  port: 3835
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 36
+  retries: 3
+  quality: buggy
