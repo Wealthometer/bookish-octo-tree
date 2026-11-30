@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 00:31:27
+version: '1.42'
+environment: development
+
+service:
+  name: twqnczrm
+  port: 3879
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 31
+  retries: 4
+  quality: standard
