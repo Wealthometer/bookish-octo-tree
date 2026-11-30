@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 00:13:58
+version: '1.12'
+environment: staging
+
+service:
+  name: upofbchq
+  port: 3402
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 51
+  retries: 2
+  quality: standard
