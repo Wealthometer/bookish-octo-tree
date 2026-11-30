@@ -1,0 +1,15 @@
+﻿# Generated: 2026-11-30 22:57:13
+version: '1.65'
+environment: production
+
+service:
+  name: potkhegr
+  port: 3001
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 50
+  retries: 4
+  quality: buggy
