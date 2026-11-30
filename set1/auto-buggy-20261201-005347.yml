@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-01 00:53:47
+version: '1.15'
+environment: staging
+
+service:
+  name: uldswyca
+  port: 3166
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 39
+  retries: 4
+  quality: buggy
