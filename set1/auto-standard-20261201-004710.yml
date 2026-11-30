@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 00:47:10
+version: '1.71'
+environment: development
+
+service:
+  name: hgzqawjt
+  port: 3942
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 23
+  retries: 2
+  quality: standard
