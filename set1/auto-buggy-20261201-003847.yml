@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-01 00:38:47
+version: '1.4'
+environment: production
+
+service:
+  name: femglnua
+  port: 3537
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 50
+  retries: 2
+  quality: buggy
