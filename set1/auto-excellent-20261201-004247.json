@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-01T00:42:47",
+        "branch": "bugfix/fix-api-8504",
+        "version": "1.47.5",
+        "quality": "excellent"
+    },
+    "data": {
+        "id": 9654,
+        "type": "user",
+        "payload": "dxIeDbgfnRmXyUCVNpFKYvuwSZjQskol",
+        "priority": 4
+,
+        "status": "active"
+    }
+}
