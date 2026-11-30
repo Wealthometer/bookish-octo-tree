@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 00:49:43
+version: '1.51'
+environment: staging
+
+service:
+  name: pwocldib
+  port: 3794
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 20
+  retries: 4
+  quality: excellent
