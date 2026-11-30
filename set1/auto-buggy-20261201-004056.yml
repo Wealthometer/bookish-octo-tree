@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-01 00:40:56
+version: '1.5'
+environment: staging
+
+service:
+  name: wrazoyuq
+  port: 3188
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 23
+  retries: 4
+  quality: buggy
