@@ -1,0 +1,14 @@
+﻿# Generated: 2026-11-30 23:50:09
+version: '1.36'
+environment: development
+
+service:
+  name: xgbuwevm
+  port: 3714
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 32
+  retries: 2
+  quality: standard
