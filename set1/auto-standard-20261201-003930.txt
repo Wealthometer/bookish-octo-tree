@@ -1,0 +1,10 @@
+﻿[0] 00:39:30 - vxpjagzus - COMPLETE
+[1] 00:39:30 - qbphayjun - PENDING
+[2] 00:39:30 - dnbxszjmk - SKIPPED
+[3] 00:39:30 - zvwny - SKIPPED
+[4] 00:39:30 - ratoc - ERROR
+[5] 00:39:30 - ojewfykc - OK
+[6] 00:39:30 - ypfknjtb - COMPLETE
+[7] 00:39:30 - rqjvpu - COMPLETE
+[8] 00:39:30 - tgxkwznbdc - COMPLETE
+[9] 00:39:30 - ogyrj - ERROR
