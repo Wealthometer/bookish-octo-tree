@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-01 00:48:38
+version: '1.40'
+environment: development
+
+service:
+  name: lwrkipnb
+  port: 3152
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 39
+  retries: 4
+  quality: buggy
