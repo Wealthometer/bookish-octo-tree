@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 00:18:26
+version: '1.53'
+environment: development
+
+service:
+  name: wqygrhvd
+  port: 3297
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 34
+  retries: 2
+  quality: standard
