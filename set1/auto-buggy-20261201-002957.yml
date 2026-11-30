@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-01 00:29:57
+version: '1.64'
+environment: production
+
+service:
+  name: bishurko
+  port: 3630
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 44
+  retries: 3
+  quality: buggy
