@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-01 00:47:32
+version: '1.6'
+environment: development
+
+service:
+  name: fzyrxlct
+  port: 3290
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 20
+  retries: 3
+  quality: buggy
