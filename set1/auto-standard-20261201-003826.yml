@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 00:38:26
+version: '1.88'
+environment: production
+
+service:
+  name: kqumdpzh
+  port: 3435
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 33
+  retries: 1
+  quality: standard
