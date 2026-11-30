@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-01 00:52:20
+version: '1.5'
+environment: development
+
+service:
+  name: koaymtsr
+  port: 3486
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 20
+  retries: 4
+  quality: buggy
