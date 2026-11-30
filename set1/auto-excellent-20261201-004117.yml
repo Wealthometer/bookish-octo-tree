@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 00:41:17
+version: '1.72'
+environment: development
+
+service:
+  name: fqyoiswe
+  port: 3255
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 27
+  retries: 3
+  quality: excellent
