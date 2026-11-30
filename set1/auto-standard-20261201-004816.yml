@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 00:48:16
+version: '1.57'
+environment: staging
+
+service:
+  name: khmygxjo
+  port: 3742
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 38
+  retries: 2
+  quality: standard
