@@ -1,0 +1,14 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-01T15:26:41",
+        "branch": "bugfix/add-config-8547",
+        "version": "1.28.8",
+        "quality": "buggy"
+    },
+    "data": {
+        "id": 9678,
+        "type": "user",
+        "payload": "DsNHLRXoPdcrFkxnyfTVEwhiqOztalup",
+        "priority": 0
+    }
+}
