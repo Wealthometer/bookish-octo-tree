@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 15:17:37
+version: '1.81'
+environment: development
+
+service:
+  name: quvbfkli
+  port: 3449
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 58
+  retries: 2
+  quality: standard
