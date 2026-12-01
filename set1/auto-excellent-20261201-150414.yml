@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 15:04:14
+version: '1.95'
+environment: development
+
+service:
+  name: ctdyeahm
+  port: 3993
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 17
+  retries: 2
+  quality: excellent
