@@ -1,0 +1,14 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-01T13:22:28",
+        "branch": "feature/fix-handler-3797",
+        "version": "1.42.9",
+        "quality": "buggy"
+    },
+    "data": {
+        "id": 3085,
+        "type": "metric",
+        "payload": "FwTMpUBfIEeQNxgHYShzZLXjdcuRVaPo",
+        "priority": 2
+    }
+}
