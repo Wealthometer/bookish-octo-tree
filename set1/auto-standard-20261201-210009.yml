@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 21:00:09
+version: '1.68'
+environment: staging
+
+service:
+  name: ykuosmlq
+  port: 3150
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 24
+  retries: 4
+  quality: standard
