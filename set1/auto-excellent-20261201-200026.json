@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-01T20:00:27",
+        "branch": "feature/fix-handler-6767",
+        "version": "1.2.6",
+        "quality": "excellent"
+    },
+    "data": {
+        "id": 3143,
+        "type": "user",
+        "payload": "zgfEDXlZPJsmtpSeVIkMnjrAKyhBovuH",
+        "priority": 0
+,
+        "status": "active"
+    }
+}
