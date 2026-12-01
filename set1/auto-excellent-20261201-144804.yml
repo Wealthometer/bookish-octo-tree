@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 14:48:04
+version: '1.95'
+environment: staging
+
+service:
+  name: xjmevbnh
+  port: 3016
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 39
+  retries: 2
+  quality: excellent
