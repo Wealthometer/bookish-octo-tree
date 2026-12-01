@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-01T15:14:18",
+        "branch": "chore/fix-api-5213",
+        "version": "1.90.2",
+        "quality": "excellent"
+    },
+    "data": {
+        "id": 4144,
+        "type": "system",
+        "payload": "syGcSXnBZQgeMLzpNWjxYtACPhJmoiKv",
+        "priority": 0
+,
+        "status": "inactive"
+    }
+}
