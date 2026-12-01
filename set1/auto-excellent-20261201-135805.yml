@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 13:58:05
+version: '1.55'
+environment: development
+
+service:
+  name: zrqjswlg
+  port: 3309
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 38
+  retries: 4
+  quality: excellent
