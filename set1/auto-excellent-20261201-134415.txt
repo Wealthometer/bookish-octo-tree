@@ -1,0 +1,8 @@
+﻿[0] 13:44:15 - gohtjiu - OK
+[1] 13:44:15 - czrluijbo - COMPLETE
+[2] 13:44:15 - jmqsbhvcrl - PENDING
+[3] 13:44:15 - fjphcwsm - SKIPPED
+[4] 13:44:15 - lkctma - ERROR
+[5] 13:44:15 - ahqgrcwe - PENDING
+[6] 13:44:15 - woiardmhbf - OK
+[7] 13:44:15 - xdzgqvweto - PENDING
