@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 21:15:39
+version: '1.52'
+environment: staging
+
+service:
+  name: rhczwjyk
+  port: 3121
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 57
+  retries: 1
+  quality: excellent
