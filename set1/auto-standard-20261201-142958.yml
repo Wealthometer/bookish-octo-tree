@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 14:29:58
+version: '1.53'
+environment: development
+
+service:
+  name: cfnxrbvk
+  port: 3987
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 17
+  retries: 2
+  quality: standard
