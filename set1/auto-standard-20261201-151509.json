@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-01T15:15:09",
+        "branch": "refactor/implement-api-6683",
+        "version": "1.80.1",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 9586,
+        "type": "event",
+        "payload": "fBuVYzaZxPLgAqcbtdRTnOCMNlXHGyhK",
+        "priority": 2
+,
+        "status": "active"
+    }
+}
