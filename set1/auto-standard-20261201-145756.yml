@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 14:57:56
+version: '1.70'
+environment: development
+
+service:
+  name: jwscampe
+  port: 3865
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 35
+  retries: 4
+  quality: standard
