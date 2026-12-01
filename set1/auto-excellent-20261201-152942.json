@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-01T15:29:42",
+        "branch": "release/optimize-api-6113",
+        "version": "1.12.6",
+        "quality": "excellent"
+    },
+    "data": {
+        "id": 1870,
+        "type": "user",
+        "payload": "VLZYtkBjycEIdQfRzSWrupDaNobmhCKx",
+        "priority": 2
+,
+        "status": "active"
+    }
+}
