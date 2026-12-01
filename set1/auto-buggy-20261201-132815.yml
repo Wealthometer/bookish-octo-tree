@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-01 13:28:15
+version: '1.66'
+environment: production
+
+service:
+  name: mdutrebp
+  port: 3739
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 42
+  retries: 4
+  quality: buggy
