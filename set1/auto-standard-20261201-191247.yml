@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 19:12:47
+version: '1.53'
+environment: development
+
+service:
+  name: vwqnzyud
+  port: 3367
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 12
+  retries: 2
+  quality: standard
