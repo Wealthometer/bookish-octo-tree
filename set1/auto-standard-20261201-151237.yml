@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 15:12:37
+version: '1.28'
+environment: production
+
+service:
+  name: dqazvgsl
+  port: 3873
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 28
+  retries: 1
+  quality: standard
