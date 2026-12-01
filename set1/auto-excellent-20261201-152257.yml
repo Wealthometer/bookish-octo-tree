@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 15:22:57
+version: '1.19'
+environment: production
+
+service:
+  name: jixoubmn
+  port: 3999
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 55
+  retries: 3
+  quality: excellent
