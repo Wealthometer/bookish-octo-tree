@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 13:09:08
+version: '1.9'
+environment: staging
+
+service:
+  name: botcnver
+  port: 3469
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 51
+  retries: 3
+  quality: excellent
