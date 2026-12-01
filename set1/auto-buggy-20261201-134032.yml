@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-01 13:40:32
+version: '1.95'
+environment: production
+
+service:
+  name: gtyvxqde
+  port: 3790
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 26
+  retries: 4
+  quality: buggy
