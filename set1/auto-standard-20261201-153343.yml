@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-01 15:33:43
+version: '1.42'
+environment: staging
+
+service:
+  name: iztelwfc
+  port: 3344
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 14
+  retries: 4
+  quality: standard
