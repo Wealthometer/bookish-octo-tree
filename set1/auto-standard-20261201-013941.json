@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-01T01:39:41",
+        "branch": "refactor/fix-config-7108",
+        "version": "1.90.7",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 7990,
+        "type": "user",
+        "payload": "QNJGfqjHpzFUdnVZkDrYvCmOcuwKBIil",
+        "priority": 1
+,
+        "status": "inactive"
+    }
+}
