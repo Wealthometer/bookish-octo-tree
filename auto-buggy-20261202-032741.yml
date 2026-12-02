@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-02 03:27:41
+version: '1.30'
+environment: development
+
+service:
+  name: dqtzfwlv
+  port: 3696
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 49
+  retries: 4
+  quality: buggy
