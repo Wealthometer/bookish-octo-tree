@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-02 10:11:07
+version: '1.4'
+environment: development
+
+service:
+  name: bpxelfmh
+  port: 3492
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 58
+  retries: 2
+  quality: buggy
