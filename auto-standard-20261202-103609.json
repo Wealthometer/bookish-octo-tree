@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-02T10:36:09",
+        "branch": "feature/fix-service-4143",
+        "version": "1.71.1",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 3654,
+        "type": "metric",
+        "payload": "vRCFBmUPTtWDYpGncfsLuQZNJorlOhez",
+        "priority": 1
+,
+        "status": "inactive"
+    }
+}
