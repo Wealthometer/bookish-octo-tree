@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-02 03:35:16
+version: '1.0'
+environment: production
+
+service:
+  name: nxvqlpho
+  port: 3478
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 15
+  retries: 4
+  quality: excellent
