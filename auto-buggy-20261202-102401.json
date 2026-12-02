@@ -1,0 +1,14 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-02T10:24:01",
+        "branch": "bugfix/add-handler-2704",
+        "version": "1.52.4",
+        "quality": "buggy"
+    },
+    "data": {
+        "id": 8419,
+        "type": "user",
+        "payload": "svwEujPNpZAhIerOJxGgaLiQzoRlTXFD",
+        "priority": 1
+    }
+}
