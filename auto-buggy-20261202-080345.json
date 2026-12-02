@@ -1,0 +1,14 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-02T08:03:46",
+        "branch": "bugfix/fix-api-6030",
+        "version": "1.6.7",
+        "quality": "buggy"
+    },
+    "data": {
+        "id": 5447,
+        "type": "event",
+        "payload": "JqamvRnukMXjhSyCPolIeYOgNwtDbxsK",
+        "priority": 4
+    }
+}
