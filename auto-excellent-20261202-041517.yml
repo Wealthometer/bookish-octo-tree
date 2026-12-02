@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-02 04:15:18
+version: '1.14'
+environment: staging
+
+service:
+  name: pdelhrcx
+  port: 3146
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 30
+  retries: 2
+  quality: excellent
