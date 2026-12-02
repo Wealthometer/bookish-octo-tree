@@ -1,0 +1,9 @@
+﻿[0] 07:59:25 - vdcqrpztl - OK
+[1] 07:59:25 - gfemjqik - OK
+[2] 07:59:25 - fqswo - PENDING
+[3] 07:59:25 - unxvwmcfja - ERROR
+[4] 07:59:25 - qrtwodfjvks - PENDING
+[5] 07:59:25 - ewfvolxuc - SKIPPED
+[6] 07:59:25 - dfourxsnzv - OK
+[7] 07:59:25 - wravoys - SKIPPED
+[8] 07:59:25 - knoeqlcz - ERROR
