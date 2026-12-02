@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-02 01:36:24
+version: '1.15'
+environment: development
+
+service:
+  name: kaqxvohm
+  port: 3404
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 33
+  retries: 4
+  quality: buggy
