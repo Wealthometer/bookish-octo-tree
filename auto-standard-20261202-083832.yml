@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-02 08:38:33
+version: '1.55'
+environment: development
+
+service:
+  name: pcswvduq
+  port: 3230
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 36
+  retries: 2
+  quality: standard
