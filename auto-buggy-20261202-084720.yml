@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-02 08:47:20
+version: '1.20'
+environment: staging
+
+service:
+  name: rjseinpf
+  port: 3849
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 56
+  retries: 2
+  quality: buggy
