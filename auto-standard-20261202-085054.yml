@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-02 08:50:54
+version: '1.78'
+environment: production
+
+service:
+  name: zruvxjlp
+  port: 3945
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 57
+  retries: 2
+  quality: standard
