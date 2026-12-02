@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-02 02:36:44
+version: '1.16'
+environment: production
+
+service:
+  name: jfvsagkc
+  port: 3757
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 16
+  retries: 2
+  quality: buggy
