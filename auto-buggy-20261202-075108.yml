@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-02 07:51:08
+version: '1.14'
+environment: staging
+
+service:
+  name: lynoxsde
+  port: 3447
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 51
+  retries: 3
+  quality: buggy
