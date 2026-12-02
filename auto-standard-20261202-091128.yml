@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-02 09:11:28
+version: '1.31'
+environment: development
+
+service:
+  name: yafxnzjc
+  port: 3238
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 59
+  retries: 4
+  quality: standard
