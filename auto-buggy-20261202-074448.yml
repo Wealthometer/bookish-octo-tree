@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-02 07:44:48
+version: '1.25'
+environment: production
+
+service:
+  name: sdrgzvui
+  port: 3105
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 48
+  retries: 4
+  quality: buggy
