@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-02T10:02:13",
+        "branch": "refactor/implement-service-7514",
+        "version": "1.93.6",
+        "quality": "excellent"
+    },
+    "data": {
+        "id": 9015,
+        "type": "user",
+        "payload": "sGzfYMSLQRdPvmJINgHTBrWpeaClqxck",
+        "priority": 3
+,
+        "status": "active"
+    }
+}
