@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-02 07:28:19
+version: '1.62'
+environment: development
+
+service:
+  name: tlemcfki
+  port: 3498
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 49
+  retries: 4
+  quality: excellent
