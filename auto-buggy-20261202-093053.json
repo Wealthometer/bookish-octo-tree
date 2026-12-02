@@ -1,0 +1,14 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-02T09:30:53",
+        "branch": "feature/fix-handler-6472",
+        "version": "1.89.6",
+        "quality": "buggy"
+    },
+    "data": {
+        "id": 4535,
+        "type": "event",
+        "payload": "PDjIyfviXRHMOGbTnkaNsmFupwdrehVc",
+        "priority": 1
+    }
+}
