@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-02 04:18:37
+version: '1.26'
+environment: staging
+
+service:
+  name: ymebshun
+  port: 3565
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 35
+  retries: 3
+  quality: excellent
