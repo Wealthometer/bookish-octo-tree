@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-02 02:29:51
+version: '1.80'
+environment: development
+
+service:
+  name: bwkvojqm
+  port: 3097
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 11
+  retries: 2
+  quality: excellent
