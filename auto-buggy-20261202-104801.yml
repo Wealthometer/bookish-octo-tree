@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-02 10:48:01
+version: '1.72'
+environment: development
+
+service:
+  name: whftblxe
+  port: 3916
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 16
+  retries: 4
+  quality: buggy
