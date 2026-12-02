@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-02 03:57:09
+version: '1.5'
+environment: development
+
+service:
+  name: zmphvxar
+  port: 3360
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 23
+  retries: 3
+  quality: buggy
