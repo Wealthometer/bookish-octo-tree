@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-02 02:33:34
+version: '1.5'
+environment: production
+
+service:
+  name: bgxjrdpa
+  port: 3901
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 39
+  retries: 1
+  quality: standard
