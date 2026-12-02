@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-02 03:54:27
+version: '1.83'
+environment: production
+
+service:
+  name: ugovbdrn
+  port: 3352
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 20
+  retries: 1
+  quality: buggy
