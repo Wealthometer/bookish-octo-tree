@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-02 08:17:55
+version: '1.66'
+environment: staging
+
+service:
+  name: lgcyxbkm
+  port: 3311
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 49
+  retries: 1
+  quality: excellent
