@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T00:26:48",
+                     "branch":  "chore/update-handler-6307",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  8999,
+                 "type":  "user",
+                 "payload":  "NCvqPcHJUXpguDomiGexQnBlYytZrSaR",
+                 "priority":  4,
+                 "status":  "inactive"
+             }
+}
