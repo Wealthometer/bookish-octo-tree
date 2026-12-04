@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 03:24:01
+environment: staging
+
+service:
+  name: gfzexymc
+  port: 3306
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 30
+  quality: excellent
