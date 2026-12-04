@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 04:36:48
+environment: development
+
+service:
+  name: jxpkzumt
+  port: 3525
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 17
+  quality: buggy
