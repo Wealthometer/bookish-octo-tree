@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 05:42:15
+environment: production
+
+service:
+  name: xbhvlmjg
+  port: 3344
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 59
+  quality: buggy
