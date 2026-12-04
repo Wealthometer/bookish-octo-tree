@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 03:47:11
+environment: development
+
+service:
+  name: vdtriayx
+  port: 3781
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 54
+  quality: standard
