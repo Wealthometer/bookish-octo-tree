@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T05:54:49",
+                     "branch":  "feature/add-service-3920",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  7061,
+                 "type":  "event",
+                 "payload":  "APdcDKhQjMubxUsGzJyTCvOBkNVHSRXp",
+                 "priority":  3,
+                 "status":  "inactive"
+             }
+}
