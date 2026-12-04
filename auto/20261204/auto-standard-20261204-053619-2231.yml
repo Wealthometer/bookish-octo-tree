@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 05:36:19
+environment: production
+
+service:
+  name: razvfxti
+  port: 3333
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 32
+  quality: standard
