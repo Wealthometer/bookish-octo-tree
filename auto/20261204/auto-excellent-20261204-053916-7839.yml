@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 05:39:16
+environment: development
+
+service:
+  name: rcpqyvet
+  port: 3462
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 49
+  quality: excellent
