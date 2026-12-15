@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-15 14:46:31
+version: '1.86'
+environment: staging
+
+service:
+  name: lnuwqgti
+  port: 3907
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 18
+  retries: 3
+  quality: buggy
