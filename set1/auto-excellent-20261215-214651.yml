@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 21:46:51
+version: '1.57'
+environment: staging
+
+service:
+  name: cnvtfhur
+  port: 3226
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 40
+  retries: 2
+  quality: excellent
