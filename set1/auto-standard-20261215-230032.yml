@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 23:00:32
+version: '1.41'
+environment: staging
+
+service:
+  name: yubdtfno
+  port: 3502
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 57
+  retries: 3
+  quality: standard
