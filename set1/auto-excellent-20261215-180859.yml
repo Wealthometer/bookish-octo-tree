@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 18:08:59
+version: '1.53'
+environment: staging
+
+service:
+  name: hojvcfax
+  port: 3450
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 58
+  retries: 4
+  quality: excellent
