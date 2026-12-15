@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-15 22:50:38
+version: '1.2'
+environment: production
+
+service:
+  name: ebuomdyz
+  port: 3003
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 24
+  retries: 3
+  quality: buggy
