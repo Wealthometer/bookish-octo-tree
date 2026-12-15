@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 20:23:24
+version: '1.10'
+environment: development
+
+service:
+  name: wzmjcfeo
+  port: 3930
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 20
+  retries: 4
+  quality: excellent
