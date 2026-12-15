@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 20:09:35
+version: '1.92'
+environment: development
+
+service:
+  name: awxkpmjq
+  port: 3683
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 24
+  retries: 2
+  quality: standard
