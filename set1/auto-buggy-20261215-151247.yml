@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-15 15:12:47
+version: '1.18'
+environment: development
+
+service:
+  name: apvfbkhi
+  port: 3471
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 34
+  retries: 2
+  quality: buggy
