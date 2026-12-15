@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 21:57:13
+version: '1.56'
+environment: development
+
+service:
+  name: snjzgyxm
+  port: 3508
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 19
+  retries: 1
+  quality: standard
