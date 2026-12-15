@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-15 19:11:21
+version: '1.23'
+environment: production
+
+service:
+  name: tyzhfakn
+  port: 3144
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 53
+  retries: 1
+  quality: buggy
