@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-15T20:39:08",
+        "branch": "release/implement-config-2853",
+        "version": "1.60.0",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 1591,
+        "type": "user",
+        "payload": "lVWToxjCgvNJSLrhZFEmpPsdYGqfyikU",
+        "priority": 3
+,
+        "status": "inactive"
+    }
+}
