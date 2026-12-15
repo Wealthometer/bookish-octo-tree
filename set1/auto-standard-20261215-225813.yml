@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 22:58:13
+version: '1.45'
+environment: staging
+
+service:
+  name: akqvugwn
+  port: 3127
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 31
+  retries: 2
+  quality: standard
