@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 20:15:09
+version: '1.47'
+environment: development
+
+service:
+  name: pofthyzn
+  port: 3235
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 37
+  retries: 2
+  quality: standard
