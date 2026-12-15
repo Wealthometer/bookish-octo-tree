@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 22:08:00
+version: '1.19'
+environment: staging
+
+service:
+  name: jpbqucyx
+  port: 3434
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 19
+  retries: 3
+  quality: excellent
