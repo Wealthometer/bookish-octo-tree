@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 21:43:32
+version: '1.87'
+environment: production
+
+service:
+  name: bnfiysaz
+  port: 3542
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 19
+  retries: 3
+  quality: standard
