@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 18:01:39
+version: '1.39'
+environment: staging
+
+service:
+  name: kzqebdnf
+  port: 3584
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 47
+  retries: 4
+  quality: standard
