@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 19:43:30
+version: '1.53'
+environment: development
+
+service:
+  name: bvfauiwc
+  port: 3492
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 26
+  retries: 3
+  quality: standard
