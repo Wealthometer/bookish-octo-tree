@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-15 20:24:58
+version: '1.52'
+environment: staging
+
+service:
+  name: zkliuavs
+  port: 3354
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 53
+  retries: 4
+  quality: buggy
