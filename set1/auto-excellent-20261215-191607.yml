@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 19:16:07
+version: '1.33'
+environment: production
+
+service:
+  name: pizrebns
+  port: 3829
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 22
+  retries: 3
+  quality: excellent
