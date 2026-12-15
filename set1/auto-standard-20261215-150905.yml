@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 15:09:05
+version: '1.22'
+environment: production
+
+service:
+  name: mizgxtbs
+  port: 3800
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 54
+  retries: 3
+  quality: standard
