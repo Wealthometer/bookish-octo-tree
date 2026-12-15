@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-15 15:00:02
+version: '1.60'
+environment: development
+
+service:
+  name: agmjyvdp
+  port: 3606
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 21
+  retries: 2
+  quality: buggy
