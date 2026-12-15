@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-15 20:57:26
+version: '1.50'
+environment: development
+
+service:
+  name: uqmybxke
+  port: 3694
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 41
+  retries: 3
+  quality: buggy
