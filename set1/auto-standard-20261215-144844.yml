@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 14:48:44
+version: '1.80'
+environment: development
+
+service:
+  name: cvsfieun
+  port: 3388
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 22
+  retries: 4
+  quality: standard
