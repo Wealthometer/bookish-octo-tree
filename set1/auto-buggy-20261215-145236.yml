@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-15 14:52:36
+version: '1.68'
+environment: production
+
+service:
+  name: mxoiplzw
+  port: 3483
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 16
+  retries: 1
+  quality: buggy
