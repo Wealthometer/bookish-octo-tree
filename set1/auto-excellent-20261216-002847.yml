@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-16 00:28:47
+version: '1.74'
+environment: production
+
+service:
+  name: rspqhitv
+  port: 3250
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 54
+  retries: 2
+  quality: excellent
