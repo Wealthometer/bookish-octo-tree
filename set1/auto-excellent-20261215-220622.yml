@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 22:06:22
+version: '1.92'
+environment: staging
+
+service:
+  name: pwgoxlei
+  port: 3082
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 32
+  retries: 3
+  quality: excellent
