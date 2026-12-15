@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 13:55:51
+version: '1.12'
+environment: development
+
+service:
+  name: yvmquseb
+  port: 3295
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 36
+  retries: 4
+  quality: standard
