@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 23:18:07
+version: '1.48'
+environment: production
+
+service:
+  name: hafiyxtj
+  port: 3491
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 35
+  retries: 4
+  quality: excellent
