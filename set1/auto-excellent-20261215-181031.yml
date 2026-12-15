@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 18:10:31
+version: '1.97'
+environment: staging
+
+service:
+  name: tjfignew
+  port: 3622
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 20
+  retries: 3
+  quality: excellent
