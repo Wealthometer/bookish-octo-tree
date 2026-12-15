@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-15 18:31:28
+version: '1.9'
+environment: staging
+
+service:
+  name: nruekiyl
+  port: 3901
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 27
+  retries: 4
+  quality: buggy
