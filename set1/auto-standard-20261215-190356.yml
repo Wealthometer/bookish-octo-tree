@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 19:03:56
+version: '1.58'
+environment: development
+
+service:
+  name: cxqonjbe
+  port: 3883
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 19
+  retries: 3
+  quality: standard
