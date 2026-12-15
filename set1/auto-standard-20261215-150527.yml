@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 15:05:27
+version: '1.8'
+environment: development
+
+service:
+  name: bknjcvgq
+  port: 3469
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 38
+  retries: 3
+  quality: standard
