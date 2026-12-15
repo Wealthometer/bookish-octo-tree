@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-15 19:51:46
+version: '1.79'
+environment: staging
+
+service:
+  name: ivhsefkr
+  port: 3925
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 21
+  retries: 1
+  quality: buggy
