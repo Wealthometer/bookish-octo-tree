@@ -1,0 +1,6 @@
+﻿[0] 14:43:12 - ubwpri - COMPLETE
+[1] 14:43:12 - eqnajr - OK
+[2] 14:43:12 - igszdfrotvu - ERROR
+[3] 14:43:12 - ithcwdxzo - PENDING
+[4] 14:43:12 - pcagt - SKIPPED
+[5] 14:43:12 - fnxlmgsechy - SKIPPED
