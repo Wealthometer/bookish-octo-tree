@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 14:31:54
+version: '1.2'
+environment: production
+
+service:
+  name: vscbamli
+  port: 3544
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 44
+  retries: 3
+  quality: standard
