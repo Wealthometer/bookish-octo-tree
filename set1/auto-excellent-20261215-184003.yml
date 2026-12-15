@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 18:40:03
+version: '1.25'
+environment: production
+
+service:
+  name: odyunehk
+  port: 3749
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 48
+  retries: 3
+  quality: excellent
