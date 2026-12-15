@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-15 23:38:05
+version: '1.14'
+environment: production
+
+service:
+  name: ndylowcg
+  port: 3594
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 33
+  retries: 4
+  quality: buggy
