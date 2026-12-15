@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-16 00:13:59
+version: '1.56'
+environment: staging
+
+service:
+  name: riylwfkv
+  port: 3543
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 17
+  retries: 2
+  quality: buggy
