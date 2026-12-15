@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 22:40:16
+version: '1.43'
+environment: production
+
+service:
+  name: nmpogfat
+  port: 3709
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 15
+  retries: 2
+  quality: excellent
