@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-15T21:41:53",
+        "branch": "chore/fix-handler-5211",
+        "version": "1.50.2",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 2492,
+        "type": "user",
+        "payload": "XaSshPAxUInpYQBJklryDiTvoCdbcRmw",
+        "priority": 4
+,
+        "status": "inactive"
+    }
+}
