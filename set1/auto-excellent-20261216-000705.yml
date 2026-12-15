@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-16 00:07:05
+version: '1.38'
+environment: production
+
+service:
+  name: uizejbap
+  port: 3801
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 34
+  retries: 3
+  quality: excellent
