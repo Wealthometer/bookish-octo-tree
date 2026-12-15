@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-15 13:46:20
+version: '1.76'
+environment: production
+
+service:
+  name: xsqnkdgw
+  port: 3904
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 45
+  retries: 1
+  quality: buggy
