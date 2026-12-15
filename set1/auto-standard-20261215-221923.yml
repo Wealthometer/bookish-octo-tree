@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-15 22:19:23
+version: '1.80'
+environment: staging
+
+service:
+  name: wxbnoprv
+  port: 3058
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 20
+  retries: 4
+  quality: standard
