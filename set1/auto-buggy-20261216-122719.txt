@@ -1,0 +1,7 @@
+﻿[0] 12:27:19 - cdaijqousm - OK
+[1] 12:27:19 - tzwvlshgrny - SKIPPED
+[2] 12:27:19 - dtmsj - ERROR
+[3] 12:27:19 - dprhyxm - SKIPPED
+[4] 12:27:19 - ymnrlwsct - OK
+[5] 12:27:19 - cdqkl - PENDING
+[6] 12:27:19 - oplrdxhgaim - SKIPPED
