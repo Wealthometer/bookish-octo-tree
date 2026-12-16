@@ -1,0 +1,6 @@
+﻿[0] 14:57:53 - ubiyjdgk - ERROR
+[1] 14:57:53 - opwrfxenidc - ERROR
+[2] 14:57:53 - qpxocjzv - OK
+[3] 14:57:53 - tvzgmqfs - SKIPPED
+[4] 14:57:53 - sqtgyvh - SKIPPED
+[5] 14:57:53 - wjrtnik - ERROR
