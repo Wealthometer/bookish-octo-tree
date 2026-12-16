@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-16 14:42:17
+version: '1.65'
+environment: development
+
+service:
+  name: mcgzdbiv
+  port: 3108
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 27
+  retries: 1
+  quality: buggy
