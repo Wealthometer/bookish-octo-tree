@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-16 14:03:49
+version: '1.13'
+environment: production
+
+service:
+  name: sgwiycuj
+  port: 3126
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 34
+  retries: 2
+  quality: excellent
