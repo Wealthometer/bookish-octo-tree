@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-17 00:38:49
+version: '1.41'
+environment: staging
+
+service:
+  name: ltiofjup
+  port: 3919
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 56
+  retries: 4
+  quality: buggy
