@@ -1,0 +1,6 @@
+﻿[0] 00:12:37 - dugatlc - PENDING
+[1] 00:12:37 - dlkznqbpxja - PENDING
+[2] 00:12:37 - sokdz - PENDING
+[3] 00:12:37 - zkvobqxjic - OK
+[4] 00:12:37 - kurmzdpqby - SKIPPED
+[5] 00:12:37 - thsafq - OK
