@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-16 23:59:22
+version: '1.10'
+environment: development
+
+service:
+  name: jayzicpv
+  port: 3999
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 43
+  retries: 1
+  quality: buggy
