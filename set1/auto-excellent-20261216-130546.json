@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-16T13:05:46",
+        "branch": "refactor/implement-handler-8959",
+        "version": "1.37.7",
+        "quality": "excellent"
+    },
+    "data": {
+        "id": 220,
+        "type": "user",
+        "payload": "LOiuyNqUGQCJDhlAYaTKEfFgtndWrowX",
+        "priority": 1
+,
+        "status": "active"
+    }
+}
