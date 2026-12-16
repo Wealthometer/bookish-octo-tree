@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-16 23:37:49
+version: '1.97'
+environment: staging
+
+service:
+  name: qgaznlsr
+  port: 3629
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 57
+  retries: 3
+  quality: buggy
