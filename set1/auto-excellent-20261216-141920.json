@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-16T14:19:20",
+        "branch": "bugfix/optimize-service-9797",
+        "version": "1.13.0",
+        "quality": "excellent"
+    },
+    "data": {
+        "id": 8377,
+        "type": "user",
+        "payload": "ZgrEaCtcpmBRAnuqXLJFyhGUzeQfDlwS",
+        "priority": 2
+,
+        "status": "active"
+    }
+}
