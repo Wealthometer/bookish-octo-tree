@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-16 23:48:00
+version: '1.59'
+environment: production
+
+service:
+  name: qopuxtnl
+  port: 3475
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 53
+  retries: 1
+  quality: excellent
