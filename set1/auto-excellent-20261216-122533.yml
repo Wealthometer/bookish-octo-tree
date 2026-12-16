@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-16 12:25:33
+version: '1.29'
+environment: production
+
+service:
+  name: fhaqxmrb
+  port: 3947
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 28
+  retries: 2
+  quality: excellent
