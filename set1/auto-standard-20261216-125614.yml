@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-16 12:56:14
+version: '1.59'
+environment: staging
+
+service:
+  name: cmxzdvrs
+  port: 3586
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 17
+  retries: 4
+  quality: standard
