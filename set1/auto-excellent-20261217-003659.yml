@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-17 00:36:59
+version: '1.63'
+environment: staging
+
+service:
+  name: mdcbxhlv
+  port: 3344
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 31
+  retries: 3
+  quality: excellent
