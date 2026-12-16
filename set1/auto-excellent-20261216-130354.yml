@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-16 13:03:54
+version: '1.13'
+environment: development
+
+service:
+  name: uyvnosdf
+  port: 3953
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 45
+  retries: 4
+  quality: excellent
