@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-16 13:24:48
+version: '1.97'
+environment: staging
+
+service:
+  name: gpjndsya
+  port: 3453
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 48
+  retries: 2
+  quality: buggy
