@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-16T14:35:28",
+        "branch": "bugfix/optimize-handler-8953",
+        "version": "1.13.7",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 6444,
+        "type": "event",
+        "payload": "WJnFzuQvSjtUwNokIRchmVXGAMCZOsye",
+        "priority": 0
+,
+        "status": "active"
+    }
+}
