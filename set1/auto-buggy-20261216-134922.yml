@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-16 13:49:22
+version: '1.97'
+environment: development
+
+service:
+  name: xakomrqc
+  port: 3618
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 58
+  retries: 1
+  quality: buggy
