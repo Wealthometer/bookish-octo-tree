@@ -1,0 +1,8 @@
+﻿[0] 11:56:51 - tsyrln - SKIPPED
+[1] 11:56:51 - shrumvklp - SKIPPED
+[2] 11:56:51 - mikloshgj - ERROR
+[3] 11:56:51 - hblaxce - PENDING
+[4] 11:56:51 - rfymioj - OK
+[5] 11:56:51 - jfpxvyuzt - SKIPPED
+[6] 11:56:51 - okbeitxgr - SKIPPED
+[7] 11:56:51 - qdgak - ERROR
