@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-17 00:55:25
+version: '1.89'
+environment: development
+
+service:
+  name: khmqidpe
+  port: 3616
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 40
+  retries: 4
+  quality: buggy
