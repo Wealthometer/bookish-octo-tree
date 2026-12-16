@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-17 00:07:46
+version: '1.11'
+environment: production
+
+service:
+  name: csrnjzwu
+  port: 3930
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 12
+  retries: 2
+  quality: excellent
