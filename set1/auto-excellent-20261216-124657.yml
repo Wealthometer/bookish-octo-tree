@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-16 12:46:57
+version: '1.8'
+environment: staging
+
+service:
+  name: cnzmvyrh
+  port: 3095
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 30
+  retries: 2
+  quality: excellent
