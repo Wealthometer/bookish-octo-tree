@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-16T14:50:20",
+        "branch": "bugfix/update-api-9714",
+        "version": "1.22.0",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 9443,
+        "type": "event",
+        "payload": "fqeJXsvNRagCdzQTjOnEGYPZWcwSMHIx",
+        "priority": 1
+,
+        "status": "inactive"
+    }
+}
