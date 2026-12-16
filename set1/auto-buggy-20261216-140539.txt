@@ -1,0 +1,8 @@
+﻿[0] 14:05:39 - dxywv - OK
+[1] 14:05:39 - actwknmuq - OK
+[2] 14:05:39 - afsdmtq - COMPLETE
+[3] 14:05:39 - pactyuog - SKIPPED
+[4] 14:05:39 - espukrvwxj - ERROR
+[5] 14:05:39 - gspmdhf - PENDING
+[6] 14:05:39 - nrzclp - PENDING
+[7] 14:05:39 - sdtzypf - ERROR
