@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-16 16:49:41
+version: '1.79'
+environment: development
+
+service:
+  name: wgikaxtl
+  port: 3050
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 11
+  retries: 4
+  quality: standard
