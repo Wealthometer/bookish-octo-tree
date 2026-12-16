@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-17 00:59:08
+version: '1.68'
+environment: development
+
+service:
+  name: uqtdxpfa
+  port: 3747
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 23
+  retries: 2
+  quality: buggy
