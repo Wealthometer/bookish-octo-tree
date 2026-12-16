@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-16 12:54:33
+version: '1.13'
+environment: development
+
+service:
+  name: xidearpl
+  port: 3087
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 22
+  retries: 4
+  quality: standard
