@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-16T01:18:34",
+        "branch": "hotfix/fix-handler-4247",
+        "version": "1.94.8",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 7846,
+        "type": "event",
+        "payload": "QmgFiJLGnejVwtBvqRASZUkMuarphslf",
+        "priority": 3
+,
+        "status": "inactive"
+    }
+}
