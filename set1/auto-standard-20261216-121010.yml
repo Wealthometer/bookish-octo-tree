@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-16 12:10:10
+version: '1.28'
+environment: production
+
+service:
+  name: zfwqksvr
+  port: 3763
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 32
+  retries: 3
+  quality: standard
