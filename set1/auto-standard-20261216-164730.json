@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-16T16:47:30",
+        "branch": "bugfix/fix-api-7474",
+        "version": "1.13.6",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 4211,
+        "type": "event",
+        "payload": "tfOpmrxKCAWoVgMLXRBUlhqFTuQjGNkH",
+        "priority": 4
+,
+        "status": "inactive"
+    }
+}
