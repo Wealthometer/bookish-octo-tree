@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-16 13:52:50
+version: '1.58'
+environment: development
+
+service:
+  name: xvcfiuhg
+  port: 3293
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 44
+  retries: 3
+  quality: excellent
