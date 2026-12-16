@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-17 00:21:01
+version: '1.70'
+environment: development
+
+service:
+  name: joruaixs
+  port: 3402
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 33
+  retries: 2
+  quality: buggy
