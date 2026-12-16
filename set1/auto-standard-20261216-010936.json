@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-16T01:09:36",
+        "branch": "hotfix/fix-api-7054",
+        "version": "1.49.5",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 425,
+        "type": "metric",
+        "payload": "zZyfbKtWoaFigYxECUqDrjHQMmTPvBJG",
+        "priority": 2
+,
+        "status": "inactive"
+    }
+}
