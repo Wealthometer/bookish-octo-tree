@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-16 14:30:15
+version: '1.66'
+environment: production
+
+service:
+  name: bichsmxd
+  port: 3390
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 30
+  retries: 3
+  quality: buggy
