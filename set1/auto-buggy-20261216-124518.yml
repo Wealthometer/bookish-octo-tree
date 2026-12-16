@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-16 12:45:18
+version: '1.43'
+environment: staging
+
+service:
+  name: fuchasev
+  port: 3571
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 12
+  retries: 2
+  quality: buggy
