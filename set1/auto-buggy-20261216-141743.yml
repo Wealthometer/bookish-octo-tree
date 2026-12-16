@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-16 14:17:43
+version: '1.35'
+environment: staging
+
+service:
+  name: rhaoxkfn
+  port: 3719
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 34
+  retries: 1
+  quality: buggy
