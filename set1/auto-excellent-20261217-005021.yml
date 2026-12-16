@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-17 00:50:21
+version: '1.45'
+environment: development
+
+service:
+  name: qghylwmz
+  port: 3179
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 10
+  retries: 3
+  quality: excellent
