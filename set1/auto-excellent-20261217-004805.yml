@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-17 00:48:05
+version: '1.14'
+environment: staging
+
+service:
+  name: eufjlyos
+  port: 3741
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 14
+  retries: 2
+  quality: excellent
