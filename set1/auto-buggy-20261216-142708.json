@@ -1,0 +1,14 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-16T14:27:08",
+        "branch": "chore/optimize-handler-8997",
+        "version": "1.65.2",
+        "quality": "buggy"
+    },
+    "data": {
+        "id": 5667,
+        "type": "event",
+        "payload": "uMhXxFzfyZjarENqcURwKnBCpItAdSmo",
+        "priority": 1
+    }
+}
