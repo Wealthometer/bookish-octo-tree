@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-18 00:37:11
+version: '1.7'
+environment: development
+
+service:
+  name: vszklfub
+  port: 3208
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 15
+  retries: 1
+  quality: excellent
