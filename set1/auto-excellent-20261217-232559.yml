@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-17 23:25:59
+version: '1.10'
+environment: production
+
+service:
+  name: fcthqeav
+  port: 3400
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 45
+  retries: 2
+  quality: excellent
