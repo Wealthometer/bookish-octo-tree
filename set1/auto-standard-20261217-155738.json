@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-17T15:57:38",
+        "branch": "refactor/add-handler-8486",
+        "version": "1.56.7",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 6256,
+        "type": "event",
+        "payload": "sYPhkGuKVZnxAmypwbMzeQOavWSiDNTC",
+        "priority": 4
+,
+        "status": "active"
+    }
+}
