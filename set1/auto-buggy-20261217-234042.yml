@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-17 23:40:42
+version: '1.37'
+environment: development
+
+service:
+  name: haovuxlj
+  port: 3800
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 46
+  retries: 3
+  quality: buggy
