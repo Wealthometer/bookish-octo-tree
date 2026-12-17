@@ -1,0 +1,7 @@
+﻿[0] 21:55:58 - ngpfzwom - ERROR
+[1] 21:55:58 - tkqoa - OK
+[2] 21:55:58 - pdymzxbjita - COMPLETE
+[3] 21:55:58 - ehmxlap - PENDING
+[4] 21:55:58 - anycs - ERROR
+[5] 21:55:58 - vojipzrgk - ERROR
+[6] 21:55:58 - acgmhxsk - SKIPPED
