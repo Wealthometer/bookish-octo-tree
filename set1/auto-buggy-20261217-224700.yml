@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-17 22:47:00
+version: '1.88'
+environment: production
+
+service:
+  name: ndhyimbu
+  port: 3941
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 20
+  retries: 3
+  quality: buggy
