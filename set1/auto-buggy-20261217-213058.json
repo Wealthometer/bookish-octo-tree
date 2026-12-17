@@ -1,0 +1,14 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-17T21:30:58",
+        "branch": "hotfix/optimize-handler-8148",
+        "version": "1.87.3",
+        "quality": "buggy"
+    },
+    "data": {
+        "id": 2731,
+        "type": "event",
+        "payload": "hFeftdacLQRbWXwBkzDMOjZYrSgyqxpI",
+        "priority": 3
+    }
+}
