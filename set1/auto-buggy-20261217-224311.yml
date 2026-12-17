@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-17 22:43:11
+version: '1.60'
+environment: production
+
+service:
+  name: eoavjhiz
+  port: 3724
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 23
+  retries: 3
+  quality: buggy
