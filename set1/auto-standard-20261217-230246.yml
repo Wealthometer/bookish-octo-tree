@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-17 23:02:46
+version: '1.49'
+environment: staging
+
+service:
+  name: breskjwc
+  port: 3674
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 17
+  retries: 1
+  quality: standard
