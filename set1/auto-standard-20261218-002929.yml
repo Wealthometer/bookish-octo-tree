@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-18 00:29:29
+version: '1.62'
+environment: staging
+
+service:
+  name: oakcdqwh
+  port: 3820
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 12
+  retries: 4
+  quality: standard
