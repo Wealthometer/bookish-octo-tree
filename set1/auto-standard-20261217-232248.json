@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-17T23:22:48",
+        "branch": "release/add-api-5798",
+        "version": "1.62.5",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 8512,
+        "type": "user",
+        "payload": "DeJHUYkaEFzQyWnNMuSAfwCbgXxtZVTs",
+        "priority": 1
+,
+        "status": "inactive"
+    }
+}
