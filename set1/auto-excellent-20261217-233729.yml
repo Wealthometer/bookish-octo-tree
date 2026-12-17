@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-17 23:37:29
+version: '1.83'
+environment: development
+
+service:
+  name: qkxcstgl
+  port: 3781
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 11
+  retries: 3
+  quality: excellent
