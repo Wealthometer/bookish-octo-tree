@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-17 23:56:31
+version: '1.14'
+environment: staging
+
+service:
+  name: jrdysgva
+  port: 3311
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 53
+  retries: 2
+  quality: buggy
