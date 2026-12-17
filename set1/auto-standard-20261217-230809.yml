@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-17 23:08:09
+version: '1.35'
+environment: production
+
+service:
+  name: solkucrw
+  port: 3032
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 38
+  retries: 4
+  quality: standard
