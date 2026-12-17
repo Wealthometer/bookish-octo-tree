@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-17 22:58:40
+version: '1.70'
+environment: production
+
+service:
+  name: ltmpozyv
+  port: 3146
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 36
+  retries: 3
+  quality: standard
