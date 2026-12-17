@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-18 00:48:24
+version: '1.27'
+environment: development
+
+service:
+  name: jbktrmsd
+  port: 3717
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 14
+  retries: 3
+  quality: excellent
