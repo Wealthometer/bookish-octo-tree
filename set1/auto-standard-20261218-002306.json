@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-18T00:23:06",
+        "branch": "chore/add-api-2077",
+        "version": "1.39.5",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 2866,
+        "type": "event",
+        "payload": "RBVbFlJIrKjwOeYqZdvSUGzPnpamyATf",
+        "priority": 3
+,
+        "status": "active"
+    }
+}
