@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-18 00:32:32
+version: '1.68'
+environment: development
+
+service:
+  name: vqimgwop
+  port: 3749
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 50
+  retries: 1
+  quality: excellent
