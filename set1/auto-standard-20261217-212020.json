@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-17T21:20:20",
+        "branch": "hotfix/update-utils-3151",
+        "version": "1.22.5",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 1259,
+        "type": "metric",
+        "payload": "fVLinrxTAHFWJelUuDjOEgqGPKYNzXvR",
+        "priority": 1
+,
+        "status": "active"
+    }
+}
