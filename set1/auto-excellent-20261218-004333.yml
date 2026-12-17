@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-18 00:43:33
+version: '1.33'
+environment: staging
+
+service:
+  name: qbiogekw
+  port: 3932
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 13
+  retries: 3
+  quality: excellent
