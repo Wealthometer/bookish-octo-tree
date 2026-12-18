@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 00:38:01
+version: '1.95'
+environment: development
+
+service:
+  name: pclfegsy
+  port: 3783
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 38
+  retries: 2
+  quality: excellent
