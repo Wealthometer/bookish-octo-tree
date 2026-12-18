@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-18 14:20:07
+version: '1.25'
+environment: staging
+
+service:
+  name: xzjufsya
+  port: 3080
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 49
+  retries: 1
+  quality: standard
