@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 00:43:26
+version: '1.40'
+environment: production
+
+service:
+  name: lrvokyfn
+  port: 3149
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 38
+  retries: 1
+  quality: excellent
