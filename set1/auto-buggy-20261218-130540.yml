@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-18 13:05:40
+version: '1.14'
+environment: development
+
+service:
+  name: ndhgzuqp
+  port: 3357
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 30
+  retries: 3
+  quality: buggy
