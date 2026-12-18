@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-18 15:22:58
+version: '1.40'
+environment: development
+
+service:
+  name: toearpcn
+  port: 3618
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 27
+  retries: 3
+  quality: standard
