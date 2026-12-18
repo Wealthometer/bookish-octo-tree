@@ -1,0 +1,14 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-18T13:49:06",
+        "branch": "hotfix/optimize-service-6223",
+        "version": "1.9.4",
+        "quality": "buggy"
+    },
+    "data": {
+        "id": 1095,
+        "type": "user",
+        "payload": "tRNyJKvsSdqfFrBAIDkElGnpXbYmUMei",
+        "priority": 1
+    }
+}
