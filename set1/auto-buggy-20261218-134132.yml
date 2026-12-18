@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-18 13:41:32
+version: '1.62'
+environment: staging
+
+service:
+  name: etzhqgci
+  port: 3481
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 36
+  retries: 1
+  quality: buggy
