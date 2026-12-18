@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 00:35:25
+version: '1.94'
+environment: staging
+
+service:
+  name: bdpwihnv
+  port: 3622
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 37
+  retries: 3
+  quality: standard
