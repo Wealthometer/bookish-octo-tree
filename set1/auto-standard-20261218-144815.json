@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-18T14:48:15",
+        "branch": "refactor/implement-api-1446",
+        "version": "1.42.6",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 1543,
+        "type": "user",
+        "payload": "dTvQsoKBgztrAEkeauWHSNLIhpbYRCmy",
+        "priority": 0
+,
+        "status": "active"
+    }
+}
