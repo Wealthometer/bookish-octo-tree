@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-18 14:49:49
+version: '1.77'
+environment: staging
+
+service:
+  name: kjqetymi
+  port: 3758
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 51
+  retries: 1
+  quality: excellent
