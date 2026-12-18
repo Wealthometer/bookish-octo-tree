@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-18T04:32:24",
+        "branch": "refactor/update-utils-1263",
+        "version": "1.81.9",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 6265,
+        "type": "event",
+        "payload": "LFoqWseNMxXAvpgSRwUYztmbZBJayVCf",
+        "priority": 4
+,
+        "status": "inactive"
+    }
+}
