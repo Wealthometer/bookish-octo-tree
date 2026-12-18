@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-18 15:04:46
+version: '1.20'
+environment: production
+
+service:
+  name: nutircqj
+  port: 3101
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 13
+  retries: 2
+  quality: standard
