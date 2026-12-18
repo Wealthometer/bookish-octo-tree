@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-18 14:24:17
+version: '1.64'
+environment: production
+
+service:
+  name: iwnsfvmc
+  port: 3769
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 44
+  retries: 2
+  quality: excellent
