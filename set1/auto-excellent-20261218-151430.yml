@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-18 15:14:30
+version: '1.19'
+environment: production
+
+service:
+  name: bothaxij
+  port: 3208
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 51
+  retries: 4
+  quality: excellent
