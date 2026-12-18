@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-18 15:08:45
+version: '1.62'
+environment: staging
+
+service:
+  name: tuvcnghk
+  port: 3221
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 26
+  retries: 4
+  quality: standard
