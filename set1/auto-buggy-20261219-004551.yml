@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 00:45:51
+version: '1.63'
+environment: production
+
+service:
+  name: vcgaqhus
+  port: 3340
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 55
+  retries: 1
+  quality: buggy
