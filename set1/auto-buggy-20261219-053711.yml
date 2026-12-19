@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 05:37:11
+version: '1.48'
+environment: development
+
+service:
+  name: lgnadbpq
+  port: 3809
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 51
+  retries: 1
+  quality: buggy
