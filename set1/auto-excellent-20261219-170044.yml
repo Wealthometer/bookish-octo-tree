@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 17:00:44
+version: '1.44'
+environment: development
+
+service:
+  name: igtckrzn
+  port: 3917
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 14
+  retries: 2
+  quality: excellent
