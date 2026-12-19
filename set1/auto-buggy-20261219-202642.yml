@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 20:26:42
+version: '1.86'
+environment: development
+
+service:
+  name: nmzabqjp
+  port: 3887
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 21
+  retries: 4
+  quality: buggy
