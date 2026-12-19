@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 05:09:53
+version: '1.77'
+environment: development
+
+service:
+  name: shvfyamq
+  port: 3228
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 36
+  retries: 3
+  quality: standard
