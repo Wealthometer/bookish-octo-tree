@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 16:01:32
+version: '1.40'
+environment: staging
+
+service:
+  name: xhjkture
+  port: 3471
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 16
+  retries: 2
+  quality: standard
