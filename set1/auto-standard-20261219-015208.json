@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-19T01:52:08",
+        "branch": "refactor/update-api-8509",
+        "version": "1.99.8",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 8606,
+        "type": "user",
+        "payload": "cGhIHMwoLdjVlavSAUpTeEQWRtBursZz",
+        "priority": 2
+,
+        "status": "inactive"
+    }
+}
