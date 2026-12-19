@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 14:56:15
+version: '1.47'
+environment: production
+
+service:
+  name: evsxhgfc
+  port: 3810
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 41
+  retries: 2
+  quality: excellent
