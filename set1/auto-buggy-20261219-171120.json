@@ -1,0 +1,14 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-19T17:11:20",
+        "branch": "chore/add-handler-5458",
+        "version": "1.23.0",
+        "quality": "buggy"
+    },
+    "data": {
+        "id": 5450,
+        "type": "event",
+        "payload": "BuEyCwjadWcUoNAMlkGLzVQIpqReKFPb",
+        "priority": 3
+    }
+}
