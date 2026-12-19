@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 03:35:43
+version: '1.16'
+environment: development
+
+service:
+  name: hftcwypj
+  port: 3517
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 31
+  retries: 1
+  quality: excellent
