@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 05:59:49
+version: '1.95'
+environment: development
+
+service:
+  name: wrjkzotc
+  port: 3753
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 55
+  retries: 4
+  quality: excellent
