@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 15:32:14
+version: '1.31'
+environment: staging
+
+service:
+  name: jmoenakr
+  port: 3062
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 48
+  retries: 3
+  quality: buggy
