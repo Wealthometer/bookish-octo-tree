@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 13:21:20
+version: '1.66'
+environment: development
+
+service:
+  name: lzjodtmp
+  port: 3008
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 10
+  retries: 2
+  quality: buggy
