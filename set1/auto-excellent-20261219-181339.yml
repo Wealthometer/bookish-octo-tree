@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 18:13:39
+version: '1.97'
+environment: development
+
+service:
+  name: zgueacsn
+  port: 3526
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 42
+  retries: 2
+  quality: excellent
