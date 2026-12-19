@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 19:24:17
+version: '1.56'
+environment: staging
+
+service:
+  name: ygumhzto
+  port: 3706
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 49
+  retries: 4
+  quality: buggy
