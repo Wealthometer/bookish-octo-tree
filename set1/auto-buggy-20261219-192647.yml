@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 19:26:47
+version: '1.4'
+environment: staging
+
+service:
+  name: hufkjtpi
+  port: 3523
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 34
+  retries: 4
+  quality: buggy
