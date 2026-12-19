@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-19T17:35:51",
+        "branch": "feature/update-api-4508",
+        "version": "1.51.0",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 2921,
+        "type": "system",
+        "payload": "QFSkmAaWRnOiCgVBedxrcwDMXGTfsbyz",
+        "priority": 4
+,
+        "status": "inactive"
+    }
+}
