@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 01:02:35
+version: '1.16'
+environment: production
+
+service:
+  name: tycqvwrk
+  port: 3083
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 34
+  retries: 2
+  quality: buggy
