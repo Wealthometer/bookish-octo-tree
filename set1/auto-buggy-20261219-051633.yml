@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 05:16:33
+version: '1.9'
+environment: development
+
+service:
+  name: ijbyopcl
+  port: 3536
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 39
+  retries: 4
+  quality: buggy
