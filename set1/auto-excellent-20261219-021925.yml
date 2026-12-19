@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 02:19:25
+version: '1.21'
+environment: production
+
+service:
+  name: zrwaknxs
+  port: 3403
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 12
+  retries: 3
+  quality: excellent
