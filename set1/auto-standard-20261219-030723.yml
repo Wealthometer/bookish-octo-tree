@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 03:07:23
+version: '1.93'
+environment: development
+
+service:
+  name: kaevxuhj
+  port: 3657
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 50
+  retries: 1
+  quality: standard
