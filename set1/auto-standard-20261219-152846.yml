@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 15:28:46
+version: '1.59'
+environment: staging
+
+service:
+  name: epjvirma
+  port: 3883
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 42
+  retries: 2
+  quality: standard
