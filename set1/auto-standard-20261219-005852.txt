@@ -1,0 +1,13 @@
+﻿[0] 00:58:52 - pqxyurnoj - OK
+[1] 00:58:52 - tuqlgsxahy - OK
+[2] 00:58:52 - lkqgnbxzh - OK
+[3] 00:58:52 - niuqaycbfdg - PENDING
+[4] 00:58:52 - hdenwbmpfiy - ERROR
+[5] 00:58:52 - yuldia - OK
+[6] 00:58:52 - nrlxyuz - OK
+[7] 00:58:52 - ukgaosi - OK
+[8] 00:58:52 - gaeqtuxrfo - SKIPPED
+[9] 00:58:52 - ljboqzeci - ERROR
+[10] 00:58:52 - xvnthpc - COMPLETE
+[11] 00:58:52 - spdqjcbr - COMPLETE
+[12] 00:58:52 - vxjwhzsgt - ERROR
