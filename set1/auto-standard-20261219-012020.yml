@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 01:20:20
+version: '1.97'
+environment: development
+
+service:
+  name: ytbvcalj
+  port: 3979
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 31
+  retries: 4
+  quality: standard
