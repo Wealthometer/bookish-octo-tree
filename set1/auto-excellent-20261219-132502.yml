@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 13:25:02
+version: '1.10'
+environment: development
+
+service:
+  name: eqbcnszh
+  port: 3357
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 33
+  retries: 3
+  quality: excellent
