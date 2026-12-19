@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 04:59:18
+version: '1.62'
+environment: staging
+
+service:
+  name: ytzvehmq
+  port: 3500
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 57
+  retries: 3
+  quality: standard
