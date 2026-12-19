@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 02:16:00
+version: '1.89'
+environment: staging
+
+service:
+  name: ljmheibc
+  port: 3243
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 14
+  retries: 3
+  quality: excellent
