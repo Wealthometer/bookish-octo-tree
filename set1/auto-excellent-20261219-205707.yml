@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 20:57:07
+version: '1.97'
+environment: staging
+
+service:
+  name: fdpytshn
+  port: 3471
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 27
+  retries: 4
+  quality: excellent
