@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 14:50:18
+version: '1.60'
+environment: production
+
+service:
+  name: gpaymbsq
+  port: 3939
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 59
+  retries: 1
+  quality: excellent
