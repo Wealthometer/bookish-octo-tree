@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 17:39:40
+version: '1.84'
+environment: development
+
+service:
+  name: gqvisjco
+  port: 3095
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 59
+  retries: 1
+  quality: excellent
