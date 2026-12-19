@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 03:57:36
+version: '1.14'
+environment: development
+
+service:
+  name: khbucnxq
+  port: 3794
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 43
+  retries: 4
+  quality: buggy
