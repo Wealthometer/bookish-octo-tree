@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-19T02:02:00",
+        "branch": "release/fix-config-1404",
+        "version": "1.97.5",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 411,
+        "type": "event",
+        "payload": "XNPbEoHZnsIuGmORcfdyaMzrjBUYWqJF",
+        "priority": 0
+,
+        "status": "active"
+    }
+}
