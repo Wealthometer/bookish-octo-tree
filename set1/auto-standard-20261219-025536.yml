@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 02:55:36
+version: '1.75'
+environment: development
+
+service:
+  name: odtyuxem
+  port: 3925
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 33
+  retries: 3
+  quality: standard
