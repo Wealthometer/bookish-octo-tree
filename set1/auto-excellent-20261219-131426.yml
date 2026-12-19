@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 13:14:26
+version: '1.60'
+environment: development
+
+service:
+  name: gyrtdica
+  port: 3351
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 14
+  retries: 1
+  quality: excellent
