@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 17:55:40
+version: '1.11'
+environment: production
+
+service:
+  name: onahwsxm
+  port: 3449
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 44
+  retries: 1
+  quality: excellent
