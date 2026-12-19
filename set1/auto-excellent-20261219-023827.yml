@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 02:38:27
+version: '1.97'
+environment: staging
+
+service:
+  name: nbyeqogi
+  port: 3752
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 56
+  retries: 3
+  quality: excellent
