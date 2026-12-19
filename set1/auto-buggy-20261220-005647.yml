@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-20 00:56:47
+version: '1.27'
+environment: development
+
+service:
+  name: qomwserb
+  port: 3219
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 56
+  retries: 1
+  quality: buggy
