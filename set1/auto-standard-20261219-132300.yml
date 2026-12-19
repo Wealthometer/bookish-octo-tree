@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 13:23:00
+version: '1.28'
+environment: development
+
+service:
+  name: vyjbqanl
+  port: 3345
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 39
+  retries: 1
+  quality: standard
