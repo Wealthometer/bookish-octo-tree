@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 03:22:52
+version: '1.85'
+environment: staging
+
+service:
+  name: rijnpylw
+  port: 3106
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 35
+  retries: 3
+  quality: excellent
