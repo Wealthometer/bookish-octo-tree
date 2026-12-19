@@ -1,0 +1,6 @@
+﻿[0] 00:49:07 - cvzgsm - OK
+[1] 00:49:07 - njdghz - PENDING
+[2] 00:49:07 - arugobies - ERROR
+[3] 00:49:07 - csnyiqt - COMPLETE
+[4] 00:49:07 - rnldic - SKIPPED
+[5] 00:49:07 - xulgrpod - COMPLETE
