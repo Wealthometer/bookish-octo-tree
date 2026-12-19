@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 15:49:59
+version: '1.84'
+environment: development
+
+service:
+  name: azyujqwc
+  port: 3662
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 27
+  retries: 4
+  quality: buggy
