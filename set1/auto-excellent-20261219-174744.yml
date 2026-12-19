@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 17:47:44
+version: '1.63'
+environment: development
+
+service:
+  name: skaniboz
+  port: 3278
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 45
+  retries: 2
+  quality: excellent
