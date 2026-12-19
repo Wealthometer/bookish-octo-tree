@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 00:37:52
+version: '1.40'
+environment: staging
+
+service:
+  name: tvzuxidq
+  port: 3679
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 55
+  retries: 2
+  quality: standard
