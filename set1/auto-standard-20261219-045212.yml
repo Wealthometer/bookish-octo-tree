@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 04:52:12
+version: '1.60'
+environment: staging
+
+service:
+  name: scoxpudy
+  port: 3280
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 44
+  retries: 4
+  quality: standard
