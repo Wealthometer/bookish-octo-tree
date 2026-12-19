@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 17:18:29
+version: '1.91'
+environment: development
+
+service:
+  name: jzlvngof
+  port: 3084
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 30
+  retries: 3
+  quality: buggy
