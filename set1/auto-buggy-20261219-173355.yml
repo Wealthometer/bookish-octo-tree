@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 17:33:55
+version: '1.80'
+environment: production
+
+service:
+  name: incofsuh
+  port: 3754
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 42
+  retries: 3
+  quality: buggy
