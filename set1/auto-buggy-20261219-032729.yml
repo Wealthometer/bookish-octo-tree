@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 03:27:29
+version: '1.15'
+environment: development
+
+service:
+  name: xuiqfgyo
+  port: 3531
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 20
+  retries: 2
+  quality: buggy
