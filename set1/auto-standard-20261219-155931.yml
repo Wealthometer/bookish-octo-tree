@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 15:59:31
+version: '1.4'
+environment: development
+
+service:
+  name: uzfsbkxp
+  port: 3679
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 18
+  retries: 2
+  quality: standard
