@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 18:05:37
+version: '1.15'
+environment: staging
+
+service:
+  name: auflwhmk
+  port: 3405
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 36
+  retries: 3
+  quality: buggy
