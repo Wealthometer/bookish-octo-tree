@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-19T17:37:48",
+        "branch": "release/add-api-8789",
+        "version": "1.39.4",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 249,
+        "type": "user",
+        "payload": "IgtrOYUmadZDViwzLMJvoRyGjlbBxehT",
+        "priority": 3
+,
+        "status": "inactive"
+    }
+}
