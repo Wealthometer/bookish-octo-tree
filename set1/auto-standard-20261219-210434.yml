@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 21:04:34
+version: '1.83'
+environment: staging
+
+service:
+  name: arevpwji
+  port: 3448
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 45
+  retries: 3
+  quality: standard
