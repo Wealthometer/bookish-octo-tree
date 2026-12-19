@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 17:14:53
+version: '1.86'
+environment: production
+
+service:
+  name: qoxdpesk
+  port: 3069
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 16
+  retries: 4
+  quality: excellent
