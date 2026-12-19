@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 13:58:23
+version: '1.54'
+environment: staging
+
+service:
+  name: bpnixzkc
+  port: 3172
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 46
+  retries: 1
+  quality: buggy
