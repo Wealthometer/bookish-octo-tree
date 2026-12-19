@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-19T05:06:32",
+        "branch": "chore/implement-api-2133",
+        "version": "1.80.1",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 3833,
+        "type": "user",
+        "payload": "sJRkxpizPctOjNbAlXFEfSwQyYeHovGI",
+        "priority": 4
+,
+        "status": "active"
+    }
+}
