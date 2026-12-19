@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 04:05:20
+version: '1.93'
+environment: production
+
+service:
+  name: keltnumd
+  port: 3081
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 45
+  retries: 1
+  quality: standard
