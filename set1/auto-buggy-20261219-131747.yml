@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 13:17:47
+version: '1.64'
+environment: production
+
+service:
+  name: yizhvbnl
+  port: 3535
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 51
+  retries: 3
+  quality: buggy
