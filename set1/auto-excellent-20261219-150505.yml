@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 15:05:05
+version: '1.53'
+environment: production
+
+service:
+  name: etdphzxs
+  port: 3554
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 48
+  retries: 4
+  quality: excellent
