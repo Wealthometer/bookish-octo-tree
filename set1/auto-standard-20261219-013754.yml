@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 01:37:54
+version: '1.33'
+environment: staging
+
+service:
+  name: iqgoavxr
+  port: 3202
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 35
+  retries: 4
+  quality: standard
