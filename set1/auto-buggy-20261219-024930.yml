@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 02:49:30
+version: '1.21'
+environment: staging
+
+service:
+  name: dfiranuc
+  port: 3968
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 17
+  retries: 4
+  quality: buggy
