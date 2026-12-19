@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 17:43:43
+version: '1.47'
+environment: development
+
+service:
+  name: vabydcuz
+  port: 3231
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 15
+  retries: 4
+  quality: standard
