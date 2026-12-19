@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-19T04:08:30",
+        "branch": "hotfix/fix-handler-5448",
+        "version": "1.36.5",
+        "quality": "excellent"
+    },
+    "data": {
+        "id": 3157,
+        "type": "user",
+        "payload": "iNuFgQYkrahRvAwZIDneWpfsdVHLcEGJ",
+        "priority": 1
+,
+        "status": "active"
+    }
+}
