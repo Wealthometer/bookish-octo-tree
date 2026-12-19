@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 16:46:33
+version: '1.29'
+environment: production
+
+service:
+  name: irhyktlc
+  port: 3932
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 27
+  retries: 3
+  quality: buggy
