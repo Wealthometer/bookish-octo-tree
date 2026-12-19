@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-19T02:42:12",
+        "branch": "bugfix/add-config-6593",
+        "version": "1.50.7",
+        "quality": "excellent"
+    },
+    "data": {
+        "id": 5854,
+        "type": "user",
+        "payload": "TeOQIGDhontKuFzdpRfCJYxLZvAXgENa",
+        "priority": 2
+,
+        "status": "inactive"
+    }
+}
