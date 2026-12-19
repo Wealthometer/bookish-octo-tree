@@ -1,0 +1,9 @@
+﻿[0] 16:21:38 - ctfpr - OK
+[1] 16:21:38 - yljxr - COMPLETE
+[2] 16:21:38 - fpbmxcsnjao - COMPLETE
+[3] 16:21:38 - najoypfq - PENDING
+[4] 16:21:38 - akhzyulon - SKIPPED
+[5] 16:21:38 - uvsepymxkr - ERROR
+[6] 16:21:38 - ruwog - SKIPPED
+[7] 16:21:38 - xkoemgqr - COMPLETE
+[8] 16:21:38 - kegpwbdmox - SKIPPED
