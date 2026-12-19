@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 13:09:25
+version: '1.23'
+environment: development
+
+service:
+  name: cjzhmsrl
+  port: 3475
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 19
+  retries: 2
+  quality: standard
