@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 14:39:35
+version: '1.9'
+environment: staging
+
+service:
+  name: cbdthfoz
+  port: 3589
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 52
+  retries: 2
+  quality: standard
