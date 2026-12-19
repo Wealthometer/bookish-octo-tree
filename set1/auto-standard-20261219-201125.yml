@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 20:11:25
+version: '1.65'
+environment: development
+
+service:
+  name: ohjisulm
+  port: 3509
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 42
+  retries: 1
+  quality: standard
