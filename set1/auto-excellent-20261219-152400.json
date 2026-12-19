@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-19T15:24:00",
+        "branch": "feature/update-api-6324",
+        "version": "1.44.0",
+        "quality": "excellent"
+    },
+    "data": {
+        "id": 8595,
+        "type": "event",
+        "payload": "FHxWwuLBRAfnetOZrioDMvSqCmYUEpTa",
+        "priority": 0
+,
+        "status": "inactive"
+    }
+}
