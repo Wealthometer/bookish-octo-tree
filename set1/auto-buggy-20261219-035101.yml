@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 03:51:01
+version: '1.6'
+environment: production
+
+service:
+  name: juqfwanz
+  port: 3956
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 31
+  retries: 2
+  quality: buggy
