@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 02:44:02
+version: '1.14'
+environment: staging
+
+service:
+  name: vltwnbjr
+  port: 3564
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 24
+  retries: 3
+  quality: excellent
