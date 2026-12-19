@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-19T01:18:37",
+        "branch": "bugfix/add-api-9057",
+        "version": "1.92.9",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 7422,
+        "type": "user",
+        "payload": "rkNagnoRmVhLZzXMGlqDWxdEpbFviJKH",
+        "priority": 2
+,
+        "status": "active"
+    }
+}
