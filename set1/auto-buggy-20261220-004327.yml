@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-20 00:43:27
+version: '1.39'
+environment: production
+
+service:
+  name: rdkmxafj
+  port: 3100
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 19
+  retries: 4
+  quality: buggy
