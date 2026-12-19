@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 14:34:23
+version: '1.14'
+environment: production
+
+service:
+  name: orjitymv
+  port: 3960
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 31
+  retries: 4
+  quality: standard
