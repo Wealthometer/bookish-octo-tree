@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 15:06:47
+version: '1.24'
+environment: production
+
+service:
+  name: ytpfaqjv
+  port: 3205
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 58
+  retries: 4
+  quality: standard
