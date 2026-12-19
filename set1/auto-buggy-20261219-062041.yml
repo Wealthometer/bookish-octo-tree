@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 06:20:41
+version: '1.89'
+environment: development
+
+service:
+  name: uvkiqedl
+  port: 3457
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 24
+  retries: 4
+  quality: buggy
