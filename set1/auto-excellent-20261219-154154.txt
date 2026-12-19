@@ -1,0 +1,10 @@
+﻿[0] 15:41:54 - qvabfxzi - OK
+[1] 15:41:54 - xmgqvo - ERROR
+[2] 15:41:54 - pbwxthqmn - ERROR
+[3] 15:41:54 - egrpakszvdl - COMPLETE
+[4] 15:41:54 - kwrhnd - OK
+[5] 15:41:54 - vpimyk - OK
+[6] 15:41:54 - sqzbf - SKIPPED
+[7] 15:41:54 - ergjvpums - COMPLETE
+[8] 15:41:54 - gtumpa - COMPLETE
+[9] 15:41:54 - spuotgwf - SKIPPED
