@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-19 06:03:31
+version: '1.64'
+environment: staging
+
+service:
+  name: dqfwbpjr
+  port: 3413
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 34
+  retries: 1
+  quality: buggy
