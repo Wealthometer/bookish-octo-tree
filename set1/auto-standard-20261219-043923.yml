@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-19 04:39:23
+version: '1.2'
+environment: development
+
+service:
+  name: eliasgrf
+  port: 3390
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 54
+  retries: 3
+  quality: standard
