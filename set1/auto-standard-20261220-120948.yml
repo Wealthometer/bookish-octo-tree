@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 12:09:48
+version: '1.95'
+environment: staging
+
+service:
+  name: rslvibnf
+  port: 3371
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 28
+  retries: 3
+  quality: standard
