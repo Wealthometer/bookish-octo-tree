@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 11:41:02
+version: '1.73'
+environment: staging
+
+service:
+  name: ntwizvgr
+  port: 3730
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 39
+  retries: 4
+  quality: excellent
