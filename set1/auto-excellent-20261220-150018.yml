@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 15:00:18
+version: '1.70'
+environment: development
+
+service:
+  name: ijbekdag
+  port: 3577
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 54
+  retries: 2
+  quality: excellent
