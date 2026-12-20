@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 06:59:51
+version: '1.46'
+environment: staging
+
+service:
+  name: prcvgjzl
+  port: 3981
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 20
+  retries: 3
+  quality: excellent
