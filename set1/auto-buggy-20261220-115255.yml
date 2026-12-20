@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-20 11:52:55
+version: '1.82'
+environment: production
+
+service:
+  name: szcohrmb
+  port: 3442
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 21
+  retries: 2
+  quality: buggy
