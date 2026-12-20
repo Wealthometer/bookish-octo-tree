@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 04:11:52
+version: '1.40'
+environment: development
+
+service:
+  name: fhaycnvo
+  port: 3166
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 58
+  retries: 4
+  quality: standard
