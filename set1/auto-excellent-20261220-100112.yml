@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 10:01:12
+version: '1.92'
+environment: production
+
+service:
+  name: wovhlemd
+  port: 3966
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 34
+  retries: 1
+  quality: excellent
