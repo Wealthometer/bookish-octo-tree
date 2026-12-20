@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-20 04:38:14
+version: '1.50'
+environment: staging
+
+service:
+  name: bneowdpt
+  port: 3206
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 42
+  retries: 3
+  quality: buggy
