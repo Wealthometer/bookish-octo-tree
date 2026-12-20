@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-20 16:08:28
+version: '1.4'
+environment: development
+
+service:
+  name: ucotsqap
+  port: 3184
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 53
+  retries: 1
+  quality: buggy
