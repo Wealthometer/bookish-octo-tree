@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 01:31:49
+version: '1.56'
+environment: production
+
+service:
+  name: hlxnwifd
+  port: 3754
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 22
+  retries: 2
+  quality: excellent
