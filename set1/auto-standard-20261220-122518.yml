@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 12:25:18
+version: '1.37'
+environment: production
+
+service:
+  name: yvucpkfi
+  port: 3988
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 58
+  retries: 4
+  quality: standard
