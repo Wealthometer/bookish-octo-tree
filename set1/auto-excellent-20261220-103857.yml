@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 10:38:57
+version: '1.22'
+environment: production
+
+service:
+  name: toxpjscl
+  port: 3384
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 37
+  retries: 4
+  quality: excellent
