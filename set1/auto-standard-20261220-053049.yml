@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 05:30:49
+version: '1.53'
+environment: staging
+
+service:
+  name: xnyfluae
+  port: 3862
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 53
+  retries: 4
+  quality: standard
