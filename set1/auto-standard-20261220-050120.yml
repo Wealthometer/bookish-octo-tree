@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 05:01:20
+version: '1.29'
+environment: staging
+
+service:
+  name: ldczjseh
+  port: 3740
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 41
+  retries: 2
+  quality: standard
