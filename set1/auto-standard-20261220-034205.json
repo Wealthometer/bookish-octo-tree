@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-20T03:42:05",
+        "branch": "feature/fix-config-6833",
+        "version": "1.0.9",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 1526,
+        "type": "user",
+        "payload": "mUidTkpXZPQKCfbrWYGuzyhMsgRtBenA",
+        "priority": 1
+,
+        "status": "active"
+    }
+}
