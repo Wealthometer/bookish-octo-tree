@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 14:58:27
+version: '1.27'
+environment: production
+
+service:
+  name: jiuhywfg
+  port: 3201
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 54
+  retries: 3
+  quality: excellent
