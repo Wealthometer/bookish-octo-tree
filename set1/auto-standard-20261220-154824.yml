@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 15:48:24
+version: '1.36'
+environment: staging
+
+service:
+  name: phnjalbv
+  port: 3616
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 34
+  retries: 1
+  quality: standard
