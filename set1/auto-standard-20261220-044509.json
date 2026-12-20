@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-20T04:45:09",
+        "branch": "hotfix/implement-utils-9693",
+        "version": "1.96.1",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 5179,
+        "type": "event",
+        "payload": "pbFyvRXVNwrJnzkQgKWTSfEdmiCGuLBM",
+        "priority": 3
+,
+        "status": "inactive"
+    }
+}
