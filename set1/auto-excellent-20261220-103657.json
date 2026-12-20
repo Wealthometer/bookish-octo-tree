@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-20T10:36:57",
+        "branch": "feature/implement-handler-6937",
+        "version": "1.64.6",
+        "quality": "excellent"
+    },
+    "data": {
+        "id": 509,
+        "type": "user",
+        "payload": "afhQqvVOSAWCUjTtmZsnJlxuGKLINrYP",
+        "priority": 4
+,
+        "status": "inactive"
+    }
+}
