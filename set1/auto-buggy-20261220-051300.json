@@ -1,0 +1,14 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-20T05:13:00",
+        "branch": "release/optimize-config-7787",
+        "version": "1.91.3",
+        "quality": "buggy"
+    },
+    "data": {
+        "id": 2126,
+        "type": "user",
+        "payload": "VThEUFAMyGsgfeXtPlLnqwaBbIJpdHWu",
+        "priority": 1
+    }
+}
