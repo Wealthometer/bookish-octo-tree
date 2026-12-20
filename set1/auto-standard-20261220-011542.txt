@@ -1,0 +1,7 @@
+﻿[0] 01:15:42 - xfrzjanek - OK
+[1] 01:15:42 - kuaxf - OK
+[2] 01:15:42 - mujarsd - SKIPPED
+[3] 01:15:42 - ozcvuf - SKIPPED
+[4] 01:15:42 - ocegdzsk - COMPLETE
+[5] 01:15:42 - sgtzpue - ERROR
+[6] 01:15:42 - logixuy - ERROR
