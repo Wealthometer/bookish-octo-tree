@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-20 03:43:50
+version: '1.21'
+environment: development
+
+service:
+  name: lzsthvwy
+  port: 3277
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 27
+  retries: 4
+  quality: buggy
