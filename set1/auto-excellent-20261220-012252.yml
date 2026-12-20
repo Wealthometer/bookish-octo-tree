@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 01:22:52
+version: '1.31'
+environment: staging
+
+service:
+  name: unqfhvms
+  port: 3485
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 34
+  retries: 1
+  quality: excellent
