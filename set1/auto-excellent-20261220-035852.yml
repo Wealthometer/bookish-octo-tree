@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 03:58:52
+version: '1.33'
+environment: production
+
+service:
+  name: ufyztdsq
+  port: 3256
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 50
+  retries: 2
+  quality: excellent
