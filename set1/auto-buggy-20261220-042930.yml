@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-20 04:29:30
+version: '1.81'
+environment: production
+
+service:
+  name: olhkqire
+  port: 3656
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 27
+  retries: 2
+  quality: buggy
