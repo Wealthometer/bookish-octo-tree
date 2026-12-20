@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-20T07:02:22",
+        "branch": "bugfix/optimize-api-4630",
+        "version": "1.23.4",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 8556,
+        "type": "user",
+        "payload": "FgOvUYpPNjemEGhJRDMtiBWVSlnzfwcK",
+        "priority": 0
+,
+        "status": "active"
+    }
+}
