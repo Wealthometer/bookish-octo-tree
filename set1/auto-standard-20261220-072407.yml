@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 07:24:07
+version: '1.4'
+environment: development
+
+service:
+  name: oiqurywm
+  port: 3791
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 41
+  retries: 1
+  quality: standard
