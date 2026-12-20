@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-20T03:21:36",
+        "branch": "hotfix/update-handler-9304",
+        "version": "1.62.1",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 9592,
+        "type": "metric",
+        "payload": "gjuNLlEasqpcOwkXeQIBUdvJtYzMohSK",
+        "priority": 2
+,
+        "status": "inactive"
+    }
+}
