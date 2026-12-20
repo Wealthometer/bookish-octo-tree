@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 11:17:35
+version: '1.19'
+environment: development
+
+service:
+  name: mgfyqoxl
+  port: 3747
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 53
+  retries: 2
+  quality: standard
