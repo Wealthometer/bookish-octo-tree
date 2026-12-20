@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 03:30:49
+version: '1.94'
+environment: production
+
+service:
+  name: nplactdi
+  port: 3321
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 49
+  retries: 1
+  quality: excellent
