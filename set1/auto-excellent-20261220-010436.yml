@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 01:04:36
+version: '1.73'
+environment: development
+
+service:
+  name: ypbojkig
+  port: 3441
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 48
+  retries: 1
+  quality: excellent
