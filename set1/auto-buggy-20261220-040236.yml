@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-20 04:02:36
+version: '1.79'
+environment: development
+
+service:
+  name: bashjfmq
+  port: 3047
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 39
+  retries: 2
+  quality: buggy
