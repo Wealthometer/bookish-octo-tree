@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-20 04:43:23
+version: '1.66'
+environment: production
+
+service:
+  name: jadzhylo
+  port: 3617
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 37
+  retries: 3
+  quality: buggy
