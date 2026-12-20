@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 05:17:38
+version: '1.56'
+environment: staging
+
+service:
+  name: keorwxnp
+  port: 3757
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 13
+  retries: 4
+  quality: standard
