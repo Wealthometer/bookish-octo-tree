@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 02:40:56
+version: '1.8'
+environment: staging
+
+service:
+  name: nlhgpfbc
+  port: 3384
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 27
+  retries: 4
+  quality: standard
