@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 01:13:50
+version: '1.21'
+environment: staging
+
+service:
+  name: srepjtim
+  port: 3849
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 51
+  retries: 2
+  quality: excellent
