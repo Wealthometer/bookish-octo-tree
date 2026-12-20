@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 04:34:43
+version: '1.76'
+environment: staging
+
+service:
+  name: gipxjzme
+  port: 3275
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 54
+  retries: 2
+  quality: excellent
