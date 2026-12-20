@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 10:46:46
+version: '1.55'
+environment: production
+
+service:
+  name: vkafbhgq
+  port: 3825
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 57
+  retries: 2
+  quality: standard
