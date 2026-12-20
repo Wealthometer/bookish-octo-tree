@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 15:25:31
+version: '1.2'
+environment: development
+
+service:
+  name: kzyogtpl
+  port: 3427
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 46
+  retries: 2
+  quality: excellent
