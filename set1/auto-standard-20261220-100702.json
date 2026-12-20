@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-20T10:07:02",
+        "branch": "feature/update-service-9306",
+        "version": "1.85.1",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 6965,
+        "type": "event",
+        "payload": "YIsVDHucfCwTWLPpNBgmdkSveEXZijMq",
+        "priority": 3
+,
+        "status": "inactive"
+    }
+}
