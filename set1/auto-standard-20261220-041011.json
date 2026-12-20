@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-20T04:10:11",
+        "branch": "chore/update-api-7539",
+        "version": "1.60.1",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 855,
+        "type": "event",
+        "payload": "YfKqDAiJbdhruWxZcMFUgEsTNvPlSaGn",
+        "priority": 4
+,
+        "status": "inactive"
+    }
+}
