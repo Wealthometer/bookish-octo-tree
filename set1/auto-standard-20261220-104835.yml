@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 10:48:35
+version: '1.22'
+environment: production
+
+service:
+  name: sxuhywkq
+  port: 3055
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 50
+  retries: 3
+  quality: standard
