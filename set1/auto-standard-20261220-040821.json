@@ -1,0 +1,16 @@
+﻿{
+    "metadata": {
+        "generated": "2026-12-20T04:08:21",
+        "branch": "chore/optimize-config-7891",
+        "version": "1.4.7",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 3106,
+        "type": "user",
+        "payload": "FjVNzQylngcZovLmRJTkYWHBSxfuspDq",
+        "priority": 2
+,
+        "status": "active"
+    }
+}
