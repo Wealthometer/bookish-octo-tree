@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 16:16:53
+version: '1.43'
+environment: development
+
+service:
+  name: ydwncatj
+  port: 3049
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 29
+  retries: 4
+  quality: standard
