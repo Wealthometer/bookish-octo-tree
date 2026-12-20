@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-20 10:05:09
+version: '1.58'
+environment: staging
+
+service:
+  name: fqztcdku
+  port: 3124
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 54
+  retries: 2
+  quality: standard
