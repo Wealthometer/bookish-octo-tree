@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-21 23:12:46
+version: '1.46'
+environment: production
+
+service:
+  name: qxvwhsuy
+  port: 3271
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 12
+  retries: 1
+  quality: standard
