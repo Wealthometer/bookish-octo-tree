@@ -1,0 +1,15 @@
+﻿# Generated: 2026-12-21 22:16:47
+version: '1.35'
+environment: production
+
+service:
+  name: hgrvtpiq
+  port: 3311
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 32
+  retries: 1
+  quality: buggy
