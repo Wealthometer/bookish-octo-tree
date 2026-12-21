@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-21 22:58:25
+version: '1.51'
+environment: development
+
+service:
+  name: hbzkuwvx
+  port: 3956
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 14
+  retries: 4
+  quality: standard
