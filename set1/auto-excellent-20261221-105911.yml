@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-21 10:59:11
+version: '1.96'
+environment: production
+
+service:
+  name: gjyufpnk
+  port: 3686
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 32
+  retries: 4
+  quality: excellent
