@@ -1,0 +1,14 @@
+﻿# Generated: 2026-12-21 22:12:44
+version: '1.96'
+environment: development
+
+service:
+  name: qobclkat
+  port: 3193
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 30
+  retries: 1
+  quality: standard
